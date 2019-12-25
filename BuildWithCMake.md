@@ -56,7 +56,7 @@ For additional configuration options not mentioned on the sample command lines s
 
     (1) hg clone https://bitbucket.org/Coin3D/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
-    (3) cd_coin_build
+    (3) cd coin_build
         make
     (4) make install
     (5) cd cpack.d
@@ -148,7 +148,7 @@ On Windows the Boost root directory need to be explicitly specified as it could 
 
     (1) hg clone https://bitbucket.org/Coin3D/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
-    (3) cd_coin_build
+    (3) cd coin_build
         make
     (4) sudo make install
     (5) cd cpack.d
