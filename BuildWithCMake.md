@@ -16,12 +16,12 @@ This means you need a build tool and a C/C++ compiler that is supported by CMake
 On Microsoft Windows platforms, you don't need to install the [Cygwin environment](www.cygwin.com) or something equivalent anymore to get through the build procedure.  
 CMake will generate native projects for the build tools like Ninja, Make, XCode, or Microsoft Visual Studio/MSBuild.
 
-## Mercurial ##
+## Git ##
 
-To get the sources you need a Mercurial client, [Mercurial](https://www.mercurial-scm.org/wiki/Download) or [TortoiseHg](https://tortoisehg.bitbucket.io/download/index.html) are a good choice.  
-The Mercurial command `hg` need to be available at the command line.  
-Downloading the compressed sources from the [Downloads](https://bitbucket.org/Coin3D/coin/downloads/) section of the project won't work as the subrepositories are not be properly populated.  
-Instead of doing so you need to clone the repository (using an optional commit id), e.g. calling `hg clone -r 30674a9 https://bitbucket.org/Coin3D/coin`.
+To get the sources you need a Git client, [Git](https://www.git-scm.com/download), [Git GUI clients](https://git-scm.com/downloads/guis), or [TortoiseGit](https://tortoisegit.org/download) are a good choice.  
+The Git command `git` need to be available at the command line.  
+Downloading the compressed sources from the [Downloads](https://github.com/coin3d/coin/releases/) section of the project won't work as the .git directory is not contained in the zip and therefore submodules are not be properly populated.  
+Instead of doing so you need to clone the repository, e.g. calling `git clone --recurse-submodules https://github.com/coin3d/coin`.
 
 ## Boost ##
 
@@ -54,7 +54,7 @@ For additional configuration options not mentioned on the sample command lines s
 
 ## Linux ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) cd coin_build
         make
@@ -65,7 +65,7 @@ For additional configuration options not mentioned on the sample command lines s
 
   or
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) cmake --build coin_build --target install --config Release -- -j4
@@ -73,7 +73,7 @@ For additional configuration options not mentioned on the sample command lines s
         cpack --config debian.cmake
         cpack --config fedora.cmake
 
-1. Get the sources using Mercurial clone command.
+1. Get the sources using Git clone command.
 
 2. Configure the build.  
  If you just want a standard installation (or regenerate the Makefiles using cached options).  
@@ -99,7 +99,7 @@ For additional configuration options not mentioned on the sample command lines s
 
 ## Windows ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 2015 Win64" -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) cmake --build coin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build coin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
@@ -108,14 +108,14 @@ For additional configuration options not mentioned on the sample command lines s
 
    or
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 2015 Win64" -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) MSBuild /p:Configuration=Release /t:ALL_BUILD Coin.sln /nologo /verbosity:minimal /maxcpucount
     (4) MSBuild /p:Configuration=Release /t:INSTALL Coin.sln /nologo /verbosity:minimal /maxcpucount
     (5) cd coin_build/cpack.d
         cpack --config windows.cmake
 
-1. Get the sources using Mercurial clone command.
+1. Get the sources using Git clone command.
 
 2. Configure the build.  
  If you just want a standard installation (or regenerate the build files using cached options).  
@@ -146,7 +146,7 @@ On Windows the Boost root directory need to be explicitly specified as it could 
 
 ## macOS ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
     (3) cd coin_build
         make
@@ -157,7 +157,7 @@ On Windows the Boost root directory need to be explicitly specified as it could 
 
    or
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) sudo cmake --build coin_build --target install --config Release -- -j4
@@ -165,7 +165,7 @@ On Windows the Boost root directory need to be explicitly specified as it could 
         cpack --config darwin-dmg.cmake
         cpack --config darwin-pkg.cmake
 
-1. Get the sources using Mercurial clone command.
+1. Get the sources using Git clone command.
 
 2. Configure the build.  
  If you just want a standard installation (or regenerate the Makefiles using cached options).  
@@ -217,7 +217,7 @@ Build shared library when ON, static when OFF.  Default is ON.
     COIN_BUILD_DOCUMENTATION
 
 Build HTML documentation on all platforms when ON, as well as man pages on
-platforms other than Windows.  Default is OFF.  The latest version of the documentation can always be found on the [Documentation](https://bitbucket.org/Coin3D/coin/wiki/Documentation) page of the wiki.
+platforms other than Windows.  Default is OFF.  The latest version of the documentation can always be found on the [Documentation](https://github.com/coin3d/coin/wiki/Documentation) page of the wiki.
 
     COIN_BUILD_DOCUMENTATION_MAN
 
@@ -277,11 +277,11 @@ If you placed your Boost installation into a directory that is not known to CMak
 # GUI-Toolkit (SoQt, SoWin, SoXt, Quarter) build configuration using CMake #
 
 Building the GUI toolkits is very similar to the Coin build commands.  
-To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `soxt` or `quarter` as well as `SOQT` with `SOWIN`, `SOXT` or `QUARTER` in the build commands.
+To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `soxt` or `quarter` as well as `SOQT` with `SOWIN`, `SOXT` or `QUARTER` in the build commands. Step (5) is always an optional build step for those who intend to create distributable packages for a specific platform.
 
 ## Linux ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/soqt soqt
+    (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
     (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOQT_BUILD_DOCUMENTATION=OFF
     (3) cmake --build soqt_build --target all --config Release -- -j4
     (4) cmake --build soqt_build --target install --config Release -- -j4
@@ -291,7 +291,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 
 ## Windows ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/soqt soqt
+    (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
     (2) cmake -Hsoqt -Bsoqt_build -G "Visual Studio 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\5.12.1\msvc2015_64" -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DSOQT_BUILD_DOCUMENTATION=OFF
     (3) cmake --build soqt_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build soqt_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
@@ -300,7 +300,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 
 ## macOS ##
 
-    (1) hg clone https://bitbucket.org/Coin3D/soqt soqt
+    (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
     (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D;/usr/local/Cellar/qt/5.12.1" -DSOQT_BUILD_DOCUMENTATION=OFF -DSOQT_BUILD_MAC_FRAMEWORK=OFF
     (3) cmake --build soqt_build --target all --config Release -- -j4
     (4) cmake --build soqt_build --target install --config Release -- -j4
@@ -312,11 +312,11 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 
 To use X11 on macOS you need to provide X11/XQuartz and OpenMotif packages and build Coin with an additional option `-DCOIN_BUILD_MAC_X11=ON`.
 
-    (1) hg clone https://bitbucket.org/Coin3D/coin coin
+    (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
     (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) cmake --build coin_build --target install --config Release -- -j4
-    (1) hg clone https://bitbucket.org/Coin3D/soxt soxt
+    (1) git clone --recurse-submodules https://github.com/coin3d/soxt soxt
     (2) cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D" -DSOQT_BUILD_DOCUMENTATION=OFF -DSOQT_BUILD_MAC_FRAMEWORK=OFF
     (3) cmake --build soxt_build --target all --config Release -- -j4
     (4) cmake --build soxt_build --target install --config Release -- -j4
@@ -333,7 +333,7 @@ If you build both Debug and Release configurations and don't want to make clean 
 
 If you experience configure/build/install problems beyond what can be resolved by following the instructions in this file and the relevant README files and the FAQ, you can ask for help on the [mailing list](https://groups.google.com/group/coin3d-discuss) (subscription is needed for posting), or you can contact us per [email](coin-support@coin3d.org) for technical support.
   
-Before asking, check that the subject hasn't been discussed and resolved already by looking through the coin-discuss mailing list or at the [Coin issue tracker](https://bitbucket.org/Coin3D/coin/issues).
+Before asking, check that the subject hasn't been discussed and resolved already by looking through the coin-discuss mailing list or at the [Coin issue tracker](https://github.com/coin3d/coin/issues).
 
 If you decide to send us an email about the problem or add an entry to the issue tracker, you should include all
 the information that is relevant to the problem together with your description.
