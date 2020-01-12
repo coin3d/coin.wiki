@@ -23,4 +23,4 @@ The data type would then be id\<SCDrawable\>, used like this:
 
     - (void)setDrawable:(id<SCDrawable>)newdrawable;
 
-[back](https://bitbucket.org/Coin3D/coin/wiki/Base%20classes)
+[back](https://github.com/coin3d/coin/wiki/Base%20classes)

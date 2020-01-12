@@ -4,7 +4,7 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 
 Sounds like you are trying to run the plain binary without having it in
 an application bundle. An application bundle is a hierarchically
-organised directory that contains the executable plus additional
+organized directory that contains the executable plus additional
 resources, such as images, sounds and so on. Application bundles have
 the extension .app, and are displayed as double-clickable files in the
 Finder (i.e. you do not see them as actual directories). In essence, if

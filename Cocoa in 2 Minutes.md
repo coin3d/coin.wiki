@@ -28,7 +28,7 @@ completely separate (so you cannot e.g. derive an Objective-C class from
 a C++ class.)
 
 Objective-C++ makes it possible to write programs in Objective-C while
-keep using exisiting C++ code.
+keep using existing C++ code.
 
 Nib Files
 

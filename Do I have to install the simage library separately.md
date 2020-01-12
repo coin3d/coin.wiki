@@ -3,7 +3,7 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 # Do I have to install the simage library separately?
 
 No. Since Coin-2.0.1, the simage library is discovered and loaded at
-run-time. This means that you no longer need to install simage to be
+runtime. This means that you no longer need to install simage to be
 able to use textures. Coin comes with the latest version of the simage
 library as part of the Inventor.framework, which uses the Mac native
 QuickTime framework for image loading.

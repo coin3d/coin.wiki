@@ -2,7 +2,7 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 
 # How can I build Coin as a static library?
 
-The default way of using Coin on Mac OS X is the framwork installation.
+The default way of using Coin on Mac OS X is the framework installation.
 However, it is perfectly possible to do "Unix-style" static linking. To
 do this, you have to disable framework builds, enable static linking,
 and turn off runtime lookup of simage. For convenience, here are the

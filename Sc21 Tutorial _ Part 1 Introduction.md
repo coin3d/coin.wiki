@@ -59,7 +59,7 @@ the toolbar).
 
 The SC21 palette contains five elements. These are the basic model, view
 and controller: SCSceneGraph, SCView, and SCController; and two
-eventhandlers: SCExaminerHandler and SCCoinHandler.
+event handlers: SCExaminerHandler and SCCoinHandler.
 
 Each functional SC21 application needs at least an SCView (for display),
 an SCController (for doing the actual rendering), and an SCSceneGraph
@@ -179,7 +179,7 @@ application are:
 ## Ready for more?
 
 Part 2 of this tutorial shows you how to add interactivity to your
-scene, and teaches you the basics of the Sc21 eventhandling system.
+scene, and teaches you the basics of the Sc21 event handling system.
 [Take the next step...](Sc21%20Tutorial_Part2_Eventhandling)
 
 If you have any questions, feel free to ask on the coin-discuss list

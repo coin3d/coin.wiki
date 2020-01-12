@@ -58,7 +58,7 @@ directory side by side in the following layout:
       \
        Coin3D
          |\
-         | Coin_Hg              (repository)
+         | Coin_Git             (repository)
          |\
          | coin_build           (debug build)
          |\
@@ -68,13 +68,13 @@ directory side by side in the following layout:
 
 ### Get the source
 
-Make sure to have installed a Mercurial client, for example
-[TortoiseHg](http://tortoisehg.bitbucket.org/). Start
+Make sure to have installed a Git client, for example
+[TortoiseGit](https://tortoisegit.org/download/). Start
 `Cygwin_vs2012.bat` and do
 
     mkdir /cygdrive/c/Coin3D
     cd /cygdrive/c/Coin3D
-    hg clone https://bitbucket.org/Coin3D/coin Coin_Hg
+    git clone --recurse-submodules https://github.com/coin3d/coin Coin_Git
 
 Create the installation directory and define `COINDIR`
 
@@ -89,14 +89,14 @@ Leave the window open and continue with configuration.
     mkdir coin_build
     cd coin_build
 
-Run `../Coin_Hg/configure --help` and write down the options that match
+Run `../Coin_Git/configure --help` and write down the options that match
 your requirements. Then configure the sources for debugging, for
 example:
 
-    ../Coin_Hg/configure --with-msvcrt=mdd --prefix=/cygdrive/c/Coin3D/Coin --disable-sound --enable-threadsafe --with-alternate=debug --with-suffix=d --with-glu=/cygdrive/c/Coin3D/GLU_DLLs/GLU_Debug_msvc9/Debug
+    ../Coin_Git/configure --with-msvcrt=mdd --prefix=/cygdrive/c/Coin3D/Coin --disable-sound --enable-threadsafe --with-alternate=debug --with-suffix=d --with-glu=/cygdrive/c/Coin3D/GLU_DLLs/GLU_Debug_msvc9/Debug
 
 The above illustrates the use of the improved GLU from the
-[Superglu](https://bitbucket.org/Coin3D/superglu) repository, installed
+[Superglu](https://github.com/coin3d/superglu) repository, installed
 in the `GLU_DLLs` subdirectory.
 
 Then build and install.
@@ -112,7 +112,7 @@ Then build and install.
 
 Adjust the configure options for release, for example:
 
-    ../Coin_Hg/configure --with-msvcrt=md --prefix=/cygdrive/c/Coin3D/Coin --disable-sound --enable-threadsafe --disable-debug --disable-symbols --with-glu=/cygdrive/c/Coin3D/GLU_DLLs/GLU_Release_msvc9/Release
+    ../Coin_Git/configure --with-msvcrt=md --prefix=/cygdrive/c/Coin3D/Coin --disable-sound --enable-threadsafe --disable-debug --disable-symbols --with-glu=/cygdrive/c/Coin3D/GLU_DLLs/GLU_Release_msvc9/Release
 
 Then build and install.
 

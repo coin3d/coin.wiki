@@ -1,8 +1,8 @@
 You are here: [Home](Home) → [Documentation](Documentation) → [Mac information page](Mac%20information%20page) → [Sc21](Sc21) → Sc21 Tutorial - Part 2: Eventhandling
 
-# Sc21 Tutorial - Part 2: Eventhandling
+# Sc21 Tutorial - Part 2: Event Handling
 
-This tutorial explains how the Sc21 eventhandling system works.
+This tutorial explains how the Sc21 event handling system works.
 
 *This tutorial assumes that you are familiar with the basic Sc21
 tutorial, and builds on the sc21-tutorial-test application developed
@@ -12,7 +12,7 @@ now before continuing.*
 
 Background
 
-The Sc21 eventhandling system is described in detail in [this
+The Sc21 event handling system is described in detail in [this
 article](Eventhandling). Basically, events are received by the
 SCController instance and passed on to its SCEventHandler. There can be
 a whole chain of event handlers; if the first one does not handle the
@@ -65,7 +65,7 @@ More...
 
 The CustomEventHandling example that comes with the Sc21 distribution
 showcases a slightly more advanced usage of Sc21 event handling. Here
-you see an actual eventhandler chain in action. The example uses the
+you see an actual event handler chain in action. The example uses the
 same examiner functionality we used in this tutorial, but adds a custom
 event handler: When the \<Command\> key is pressed, events are not used
 to control the camera, but are converted to Inventor events and sent to

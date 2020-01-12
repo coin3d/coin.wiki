@@ -21,8 +21,8 @@ SoQt/Quarter.
   - [Debug and release versions](Debug%20and%20release%20versions)
   - [Redistributing your Coin3D application](Redistribution)
   - API online documentation
-      - [Coin](https://coin3d.bitbucket.io/Coin/)
-      - [SoWin](https://coin3d.bitbucket.io/SoWin/)
-      - [SoQt](https://coin3d.bitbucket.io/SoQt/)
-      - [Quarter](https://coin3d.bitbucket.io/Quarter/)
-  - [README.WIN32](https://bitbucket.org/Coin3D/coin/src/tip/README.WIN32) file for Coin/Windows
+      - [Coin](https://coin3d.github.io/docs/Coin/)
+      - [SoWin](https://coin3d.github.io/docs/SoWin/)
+      - [SoQt](https://coin3d.github.io/docs/SoQt/)
+      - [Quarter](https://coin3d.github.io/docs/Quarter/)
+  - [README.WIN32](https://github.com/coin3d/coin/blob/master/README.WIN32) file for Coin/Windows

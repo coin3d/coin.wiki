@@ -2,7 +2,7 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 
 # Linking SoXt fails with a multiply defined symbols error...
 
-The version of Openmotif installed by Fink conflicts with Apple's X11
+The version of OpenMotif installed by Fink conflicts with Apple's X11
 SDK. If you get errors like
 
     ld: multiple definitions of symbol _vendorShellClassRec
@@ -13,5 +13,5 @@ SDK. If you get errors like
     _vendorShellWidgetClass
 
 uninstall Fink's openmotif package, download the
-[Openmotif](http://www.opengroup.org/openmotif/) source and build it
+[OpenMotif](http://www.opengroup.org/openmotif/) source and build it
 yourself (basic configure && make should work).

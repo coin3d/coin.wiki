@@ -11,7 +11,7 @@ that is different.
 Most people prefer the automatic installer, which makes installing Coin
 a matter of a double-click. Installing Coin in such a way makes it easy
 to later upgrade, and the disk image also contains the CoinTools package
-to install the coin commandline tools. The -no\_inst package is provided
+to install the coin command line tools. The -no\_inst package is provided
 for you in case you do not want to use the installer. It contains only
-the Coin.framework folder itself, which you can drag'n'drop into your
+the Coin.framework folder itself, which you can drag and drop into your
 frameworks directory.

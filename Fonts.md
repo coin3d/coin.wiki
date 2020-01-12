@@ -3,15 +3,15 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 # How can I use Mac OS X fonts with Coin?
 
 There is no native support for handling fonts on Mac OS X yet. You can
-use the freetype library, though. Complete instructions follow.
+use the FreeType library, though. Complete instructions follow.
 
-1. **\[Optional\] Install freetype.** The freetype library is included
+1. **\[Optional\] Install FreeType.** The FreeType library is included
 in the Coin-2.1.1 binary SDK. If you build Coin from source code, you
-have to build freetype yourself. Version 2.1.7 or later is required. You
-can download the libfreetype source code from the [freetype website](http://www.freetype.org/download.html). Building should be
+have to build FreeType yourself. Version 2.1.7 or later is required. You
+can download the libfreetype source code from the [FreeType website](http://www.freetype.org/download.html). Building should be
 straightforward for developers who are familiar with compiling software
 on UNIX systems (i.e. it's a simple ./configure && make && make
-install). Note that the freetype library coming with Apple's X11 Beta 3
+install). Note that the FreeType library coming with Apple's X11 Beta 3
 is too old and does not work\!
 
 2. **Get yourself some TrueType fonts.** For this, you have several

@@ -9,7 +9,7 @@ before contacting The Coin Team for technical support.
   # 1. Unpack source code and make a build directory somewhere:
 
     cd /tmp
-    hg clone https://bitbucket.org/Coin3D/coin coin
+    git clone --recurse-submodules https://github.com/coin3d/coin coin
     mkdir coin-build
 
   # 2. Run configure from the build directory:
@@ -31,7 +31,7 @@ before contacting The Coin Team for technical support.
     rm -rf coin-build coin
 
 Running "make install" directly instead of "make" first and then
-"make install" is not recomended, since this will lead to partial
+"make install" is not recommended, since this will lead to partial
 installations in the case where the build breaks for some reason.  Also, if
 you want to launch all the build-commands on one command-line, don't separate
 commands with ; but separate them with && so the failure of one will stop the
@@ -52,10 +52,10 @@ compilation, and installation procedures.  This means you need a POSIX
 shell environment and a decent "make" implementation.  You also need a
 compiler for C/C++.
 
-All unixes have Bourne shells that are close enough to the POSIX
+All Unixes have Bourne shells that are close enough to the POSIX
 standard to be usable, and in the odd case where the vendor shell does
 not cut it, you can install the GNU Bourne Again Shell (bash) as a
-replacement.  Many unixes have poor make implementations wihtout
+replacement.  Many Unixes have poor make implementations without
 proper support for VPATH and other features that GNU Automake depend
 on.  If you experience problems during the build phase, you might want
 to try using GNU make instead of the vendor make program.  Make sure
@@ -105,9 +105,9 @@ Configuration Options
 
     --mandir=DIR
 
-  If you enable manpage generation, you can specify where the manpages
+  If you enable man page generation, you can specify where the man pages
   should be installed with this option.  The default is ${prefix}/man,
-  but if you install to /usr you might prefer installing manpages to
+  but if you install to /usr you might prefer installing man pages to
   /usr/share/man instead of /usr/man.
 
     --disable-dependency-tracking
@@ -116,7 +116,7 @@ Configuration Options
   somewhat.  It is necessary to use dependency-tracking for users that
   update the Coin source code between compilations without cleaning out
   the object files in the build directory.  That means you either follow
-  update the Coin source code through CVS or are modifying the source
+  update the Coin source code through VCS or are modifying the source
   code yourself.
 
   For single compilations in fresh/clean directories, dependency-
@@ -131,7 +131,7 @@ Configuration Options
 
     --disable-msvc
 
-  When using the cygwin environment, the default is to search for the
+  When using the Cygwin environment, the default is to search for the
   Microsoft Visual C++ compiler.  The configure script aborts if it is
   not found.  If you know what you are doing, and really want to use
   gcc instead, you can then disable the search for VC++ and consequently
@@ -170,7 +170,7 @@ Configuration Options
   libraries at the same time.
 
   On Windows platforms, the default configuration is to create a dynamic
-  loadable library (DLL) of Coin.  It is *not* possible to create both
+  link library (DLL) of Coin.  It is *not* possible to create both
   a DLL and a static library at the same time because the object files
   are compiled differently in those two modes.  Enabling static will
   automatically disable shared, but the -shared options has precedence
@@ -180,17 +180,17 @@ Configuration Options
 
     --enable-man
 
-  This option is used to enable the generation of manpages for the C++
+  This option is used to enable the generation of man pages for the C++
   classes Coin consist of.  See also the --mandir options listed above.
 
-  You need the "doxygen" utility to generate the manpages.
+  You need the "doxygen" utility to generate the man pages.
 
     --enable-html
 
   This option is used to enable the generation of HTML documentation for
   the C++ classes Coin consist of.
   
-  There is no --htmldir option available for GNU autoconf scripts, but
+  There is no --htmldir option available for GNU Autoconf scripts, but
   you can specify the "htmldir" variable instead, like this:
 
     configure --enable-html htmldir=doc/html
@@ -202,7 +202,7 @@ Configuration Options
 
     --disable-debug
 
-  This options turns off some run-time checking, warnings and asserts.
+  This options turns off some runtime checking, warnings and asserts.
   The default is to have them enabled.
 
   Note that you also need to use the "--disable-symbols" option
@@ -214,12 +214,12 @@ Configuration Options
   This option turns off debug symbols.  Debug symbols are needed to
   get call stacks if the library crashes, and to make it possible to
   trace the code inside a debugger with enough information available
-  within that environment to match up with the sourcecode.  The
+  within that environment to match up with the source code.  The
   default is to have debug symbols enabled.
 
     --enable-rtti
 
-  This option enables C++ RTTI (Run-Time Type Information).  RTTI takes
+  This option enables C++ RTTI (Run Time Type Information).  RTTI takes
   extra space, and is not needed for type-information in Open Inventor,
   which implements it's own type system.
 
@@ -247,33 +247,33 @@ Configuration Options
 
     --disable-dl-simage
 
-  If you don't want Coin to load the simage library at run-time, but want
+  If you don't want Coin to load the simage library at runtime, but want
   a link-time binding to simage instead, use this option.
   
     --disable-dl-glu
 
-  If you don't want Coin to load the GLU library at run-time, but want a
+  If you don't want Coin to load the GLU library at runtime, but want a
   link-time binding to GLU instead, use this option.
   
     --disable-dl-libbzip2
 
   If you don't want Coin to try to load the bzip2 compression library at
-  run-time, but want link-time binding instead, use this option.
+  runtime, but want link-time binding instead, use this option.
 
     --disable-dl-gzip
 
   If you don't want Coin to try to load the gzip compression library at
-  run-time, but want link-time binding instead, use this option.
+  runtime, but want link-time binding instead, use this option.
 
     --disable-dl-freetype
 
   If you don't want Coin to try to load the FreeType font library at
-  run-time, but want link-time binding instead, use this option.
+  runtime, but want link-time binding instead, use this option.
 
     --disable-dl-openal
 
   If you don't want Coin to try to load the OpenAL library at
-  run-time, but want link-time binding instead, use this option.
+  runtime, but want link-time binding instead, use this option.
 
     --disable-vrml97
 
@@ -359,7 +359,7 @@ Configuration Options
     --with-dl=<DIR>
 
   With this option, you can specify where the dl (dynamic loading)
-  library can be located, in case the counfigure script can not find it
+  library can be located, in case the configure script can not find it
   on its own.
 
     --without-dl
@@ -369,7 +369,7 @@ Configuration Options
   interface to the operating system's dynamic linking loader.
 
   Functions of libdl is used for dynamically binding to libraries and
-  their symbols at run-time. In Coin, this mechanism is used among
+  their symbols at runtime. In Coin, this mechanism is used among
   other things to load the simage library, and to pick up OpenGL
   recent features and extensions.
 
@@ -385,7 +385,7 @@ Configuration Options
 
   The Microsoft Windows Win32 API has a function "LoadLibrary()",
   which is used for dynamically binding to libraries and their symbols
-  at run-time. In Coin, this mechanism is used among other things to
+  at runtime. In Coin, this mechanism is used among other things to
   load the simage library, and to pick up OpenGL recent features and
   extensions.
 

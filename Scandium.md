@@ -12,6 +12,6 @@ melting point. An artificially produced radioactive isotope is used as a
 tracer in studies of oil wells and pipelines. You can find more
 information about this highly interesting element at
 [www.scandium.org](http://www.scandium.org) and the Scandium
-[wikipedia entry](http://en.wikipedia.org/wiki/Scandium)
+[Wikipedia entry](http://en.wikipedia.org/wiki/Scandium)
 
 back to the [Sc21 framework](Sc21)

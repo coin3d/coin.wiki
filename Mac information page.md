@@ -16,8 +16,8 @@ information.
 For Mac OS X-specific information, please refer to
 
   - the [Coin3D/Mac FAQ](Coin3D%20on%20Mac%20FAQ)
-  - the API documentation for [Coin](https://coin3d.bitbucket.io/Coin/), [Sc21](http://doc.coin3d.org/Sc21/) and [SoQt](https://coin3d.bitbucket.io/SoQt/)/[Quarter](https://coin3d.bitbucket.io/Quarter/)
-  - the README files for [Coin/Mac](https://bitbucket.org/Coin3D/coin/src/abc9f50968c9/README.MACOSX) and [SoQt/Mac](https://bitbucket.org/Coin3D/soqt/src/e8310fe21c1b/README.MACOSX)
+  - the API documentation for [Coin](https://coin3d.github.io/docs/Coin), [Sc21](http://doc.coin3d.org/Sc21/) and [SoQt](https://coin3d.github.io/docs/SoQt/)/[Quarter](https://coin3d.github.io/docs/Quarter/)
+  - the README files for [Coin/Mac](https://github.com/coin3d/coin/blob/master/README.MACOSX) and [SoQt/Mac](https://github.com/coin3d/soqt/blob/master/README.MACOSX)
 
 ### Contact
 

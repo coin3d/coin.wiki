@@ -9,7 +9,7 @@ _Coin3D is moving to github. Because [Bitbucket will be deleting our Mercurial r
 Coin3D is a high-level, retained-mode toolkit for effective 3D graphics development.  
 It is API compatible with Open Inventor 2.1.
 
-Coin3D is Free Software, published under the [BSD 3-clause license](http://www.opensource.org/licenses/BSD-3-Clause) [![Bitbucket license](https://img.shields.io/badge/license-BSD%203--Clause-brightgreen.svg)](https://bitbucket.org/Coin3D/coin/src/default/COPYING).
+Coin3D is Free Software, published under the [BSD 3-clause license](http://www.opensource.org/licenses/BSD-3-Clause) [![Coin license](https://img.shields.io/badge/license-BSD%203--Clause-brightgreen.svg)](https://github.com/coin3d/coin/blob/master/COPYING).
 
 ## Learn more about Coin3D
 
@@ -43,20 +43,20 @@ There is a [mailing list](https://groups.google.com/group/coin3d-discuss) on Goo
 
 ## Fork instructions
 
-If you are going to make a fork of the coin repository, be sure to also fork the subrepositories
+If you are going to make a fork of the coin repository, be sure to also fork the submodules
 
-  - <https://bitbucket.org/Coin3D/cpack.d> and
-  - <https://bitbucket.org/Coin3D/generalmsvcgeneration>.
+  - <https://github.com/coin3d/cpack.d> and
+  - <https://github.com/coin3d/generalmsvcgeneration>.
 
 Without these you will get 404 errors when you try to clone or update from your new fork.
 
-The subrepositories are listed in [.hgsub](https://bitbucket.org/Coin3D/coin/src/tip/.hgsub), and the full documentation of Mercurial subrepositories is [here](https://mercurial.selenic.com/wiki/Subrepository).
+The submodules are listed in [.gitmodules](https://github.com/coin3d/coin/blob/master/.gitmodules), and the full documentation of Git submodules is [here](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 ## Contributing
 
 If you make improvements in your fork then please take the time to make a pull request so others can easily make use of it.  
-These are [the people that are on the team](https://bitbucket.org/Coin3D/profile/members) with the power to accept your PR.  
-If you want to be on the team, then drop a line in the [mailing list](https://groups.google.com/group/coin3d-discuss), Roy and Bastiaan will be able to add you to it.
+These are [the people that are on the team](https://github.com/orgs/coin3d/people) with the power to accept your PR.  
+If you want to be on the team, then drop a line in the [mailing list](https://groups.google.com/group/coin3d-discuss), and one of the admins will be able to add you to it.
 
 ## History
 

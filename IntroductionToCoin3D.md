@@ -34,17 +34,17 @@ the same license as Coin. Coin is the core of Coin3D.
 
 ## Resources
 
-  - Web site: <https://bitbucket.org/Coin3D/coin/wiki>
-  - Documentation: <https://coin3d.bitbucket.io/>
+  - Web site: <https://github.com/coin3d/coin/wiki>
+  - Documentation: <https://coin3d.github.io/docs>
   - Mailing list: <https://groups.google.com/group/coin3d-discuss>
 
 ## Latest release
 
-See [NEWS](https://bitbucket.org/Coin3D/coin/src/tip/NEWS) for the summary of changes, [RELNOTES](https://bitbucket.org/Coin3D/coin/src/tip/RELNOTES)
+See [NEWS](https://github.com/coin3d/coin/blob/master/NEWS) for the summary of changes, [RELNOTES](https://github.com/coin3d/coin/blob/master/RELNOTES)
 for a more verbose description of the more significant updates, and
-[ChangeLog](https://bitbucket.org/Coin3D/coin/src/tip/ChangeLog) for the detailed source code update list.
+[ChangeLog](https://github.com/coin3d/coin/blob/master/ChangeLog) for the detailed source code update list.
 
-See [INSTALL](https://bitbucket.org/Coin3D/coin/src/tip/INSTALL) for installation instructions, and all the
+See [INSTALL](https://github.com/coin3d/coin/blob/master/INSTALL) for installation instructions, and all the
 other README.\* files for platform-specific notes.
 
 ## Historical Notes
@@ -79,7 +79,7 @@ Cygwin, and Mac OS X systems.
 
 Many people have contributed through the years to the success of Coin,
 be it in the form of patches, problem-reports, or other kinds of
-feedback to the core Coin developer team. The file [THANKS](https://bitbucket.org/Coin3D/coin/src/tip/THANKS)
+feedback to the core Coin developer team. The file [THANKS](https://github.com/coin3d/coin/blob/master/THANKS)
 tries to credit all those helpful souls. Our apologies to those who have
 been forgotten.
 

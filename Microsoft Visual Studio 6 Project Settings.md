@@ -9,7 +9,7 @@ to work with Coin3D.
 
 It is recommended that you familiarize yourself with SoWin before
 continuing, you can find a good introduction on the index page of the
-[SoWin API Documentation](https://coin3d.bitbucket.io/SoWin/).
+[SoWin API Documentation](https://coin3d.github.io/docs/SoWin/).
 
 When you create an application using SoWin, you can either have SoWin
 create the main application window for you, or you can embed one of the
@@ -23,14 +23,14 @@ project for such an application.
 If you want your application to have a more standard 2D user interface,
 with menus, buttons, etc, you will want to use SoWin's embedding
 capabilities. A tutorial for how to embed a SoWinExaminerViewer in a MFC
-MDI window can be found [here](https://bitbucket.org/Coin3D/coin/wiki/Using%20Coin%20with%20MFC%20and%20VisualC++).
+MDI window can be found [here](https://github.com/coin3d/coin/wiki/Using%20Coin%20with%20MFC%20and%20VisualC++).
 
 This tutorial assumes that you have installed Coin, SoWin and simage.
 
 ### Create a new project in Microsoft Visual Studio
 
 Go to File - New Project, and choose to create a "Win32 Console
-Application". Create an empy project.
+Application". Create an empty project.
 
 ### Project Settings
 
@@ -62,7 +62,7 @@ Add "$(COIN3DDIR)\\include" to the additional include directories:
 
 We need to tell Visual Studio where to find the Coin3D libraries. In the
 Link tab, choose Category "Input" and add $(COIN3DDIR)\\lib to the
-Additional libary path field:
+Additional library path field:
 
 ![](allconf_Link_Input.png)
 
@@ -86,7 +86,7 @@ modules:
 ![](release_Link_Input.png)
 
 There is no need to specifically include the simage library. Coin will
-look for a simage dll when it first needs it (e.g. if it encounters a
+look for a simage DLL when it first needs it (e.g. if it encounters a
 texture node). If a simage library is found, it is loaded into the
 address space of the application process running the mainloop using the
 LoadLibrary Win32 function. If it cannot find simage, Coin will continue
@@ -96,9 +96,9 @@ If you want to use some functions in the simage library directly, you
 should add simage1.lib to the list of library modules.
 
 Note that the release versions of these libraries (sowin1.dll,
-coin2.dll, simage1.dll) have been compiled against the multithreaded dll
-version of the C run-time library (MSVCRT.DLL). It is recommended that
-you do not mix different versions of the C run-time library.
+coin2.dll, simage1.dll) have been compiled against the multithreaded DLL
+version of the C runtime library (MSVCRT.DLL). It is recommended that
+you do not mix different versions of the C runtime library.
 
 ### Debug Specific Configurations
 
@@ -109,6 +109,6 @@ modules:
 
 Note that the debug versions of these libraries (sowin1d.dll,
 coin2d.dll, simage1d.dll) have been compiled against the debug
-multithreaded dll version of the C run-time library (MSVCRTD.DLL).
+multithreaded DLL version of the C runtime library (MSVCRTD.DLL).
 
-### [Next](https://bitbucket.org/Coin3D/coin/wiki/A%20simple%203D%20viewer%20with%20Coin%20and%20SoWin)
+### [Next](https://github.com/coin3d/coin/wiki/A%20simple%203D%20viewer%20with%20Coin%20and%20SoWin)

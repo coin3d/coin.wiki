@@ -7,8 +7,8 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 ### Source code
 
 If you are interested in the Sc21 source code, you can view it online or
-get it from our public Mercurial server:
+get it from our public Github repository:
 
-    $ hg clone http://hg.sim.no/Sc21/default Sc21
+    $ git clone --recurse-submodules http://github.com/coin3d/sc21 sc21
 
-It's the same procedure for Coin and SoQt, just replace "Sc21" above.
+It's the same procedure for Coin and SoQt, just replace "sc21" above.

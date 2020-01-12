@@ -12,18 +12,18 @@ Cocoa framework, allowing you to take advantage of the beauty and
 ease-of-use of Mac OS X' application kit by using Coin from Cocoa
 applications
 
-For more information about SC21, please go to the [Sc21 overview page](Sc21).
+For more information about Sc21, please go to the [Sc21 overview page](Sc21).
 
 ### Quarter/Mac (with Qt)
 
 The Quarter library is used to interface the core Coin library with the
-Mac OS X GUI. It is based on Nokia's [Qt](http://qt.nokia.com) user
-interface library By using the combination of Coin, Quarter and Qt, you
-get an elegant and powerful solution for writing multiplatform 3D
-software,making it possible to port your applications between Mac OS X,
+Mac OS X GUI. It is based on the [Qt](http://qt.io) user
+interface library. By using the combination of Coin, Quarter and Qt, you
+get an elegant and powerful solution for writing multi platform 3D
+software, making it possible to port your applications between Mac OS X,
 Windows, and GNU/Linux by a simple recompile.
 
-Quarter is dependent on Nokia's Qt library. Qt/Mac is the Mac OS X
+Quarter is dependent on the Qt library. Qt/Mac is the Mac OS X
 native implementation of Qt, which is available under both the LGPL and
 a commercial license development.
 
@@ -40,7 +40,7 @@ of overhead compared to using one of the user interface bindings.
 
 There is a simple example explaining how to do this, based on the GL
 utility toolkit ("GLUT"):
-[glutiv.cpp](https://bitbucket.org/Coin3D/coin/src/abc9f50968c9/examples/bindings/glutiv.cpp).
+[glutiv.cpp](https://github.com/coin3d/coin/blob/master/examples/bindings/glutiv.cpp).
 To compile and run this example, do the following:
 
 1. Open a Terminal window (/Applications/Utilities/Terminal.app).
