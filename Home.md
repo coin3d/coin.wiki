@@ -1,9 +1,5 @@
 ![Coin logo](Coin_logo.png)
 
-# _NOTICE_
-
-_Coin3D is moving to github. Because [Bitbucket will be deleting our Mercurial repositories](https://bitbucket.org/blog/sunsetting-mercurial-support-in-bitbucket), we are working to make **https://github.com/coin3d** our new home. You can [read about the progress of the migration process here](https://bitbucket.org/Coin3D/coin/issues/178/migrate-repositories-to-git-version)._
-
 # Welcome to Coin3D
 
 Coin3D is a high-level, retained-mode toolkit for effective 3D graphics development.  
