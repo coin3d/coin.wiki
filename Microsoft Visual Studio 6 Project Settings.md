@@ -9,7 +9,7 @@ to work with Coin3D.
 
 It is recommended that you familiarize yourself with SoWin before
 continuing, you can find a good introduction on the index page of the
-[SoWin API Documentation](https://coin3d.github.io/docs/SoWin/).
+[SoWin API Documentation](https://coin3d.github.io/SoWin/).
 
 When you create an application using SoWin, you can either have SoWin
 create the main application window for you, or you can embed one of the

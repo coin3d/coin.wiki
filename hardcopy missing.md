@@ -2,7 +2,7 @@ You are here: [Home](Home) → [Documentation](Documentation) → [Mac informati
 
 # I get an error about \<HardCopy/xxx.h\> not found. What's this?
 
-The include paths for the HardCopy classes for [vectorized printing](https://coin3d.github.io/docs/Coin/group__hardcopy.html) are
+The include paths for the HardCopy classes for [vectorized printing](https://coin3d.github.io/Coin/group__hardcopy.html) are
 
     #include <HardCopy/XXX>
 

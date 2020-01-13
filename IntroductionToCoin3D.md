@@ -35,7 +35,7 @@ the same license as Coin. Coin is the core of Coin3D.
 ## Resources
 
   - Web site: <https://github.com/coin3d/coin/wiki>
-  - Documentation: <https://coin3d.github.io/docs>
+  - Documentation: <https://coin3d.github.io>
   - Mailing list: <https://groups.google.com/group/coin3d-discuss>
 
 ## Latest release

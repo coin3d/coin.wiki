@@ -16,7 +16,7 @@ Secondly, you might want to change the settings for automatic render
 caching (storing rendering instructions for faster execution, usually by
 using display lists). Display lists take up precious graphics card
 memory, so we are rather conservative about when we enable caching. (See
-the [SoSeparator documentation](https://coin3d.github.io/docs/Coin/classSoSeparator.html#m0/)
+the [SoSeparator documentation](https://coin3d.github.io/Coin/classSoSeparator.html#m0/)
 for more information about render caching.) If you have enough graphics
 memory, you'll probably want to override Coin's all-too-cautious
 behaviour - try e.g. setting the COIN\_AUTOCACHE\_LOCAL\_MAX variable to
