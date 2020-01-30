@@ -58,7 +58,7 @@ If you want to be on the team, then drop a line in the [mailing list](https://gr
 
 ***BSD and Bitbucket? Coin3D used to be a commercial product, right?***
 
-From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM), later renamed to Kongsberg SIM, later merged into the parent company Kongsberg Oil & Gas Technologies ([Kongsberg](http://www.kongsberg.com/en/kogt/)).  
+From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM), later renamed to Kongsberg SIM, later merged into the parent company Kongsberg Oil & Gas Technologies ([Kongsberg](https://www.kongsberg.com/en/kogt/)).  
 During this period Coin3D was available under a dual licensing scheme, offering the choice between GPL or a Professional Edition License.  
 Mid-2011, Kongsberg decided to end Coin3D as a commercial product due to diminishing demand and changing business focus.  
 As a service to the user community Kongsberg re-licensed Coin3D under the [BSD 3-clause license](http://www.opensource.org/licenses/BSD-3-Clause).

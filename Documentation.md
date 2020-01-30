@@ -8,16 +8,16 @@ The source code has been commented for auto-generation of class hierarchy docume
 
 |             |                                                                 |
 |-------------|-----------------------------------------------------------------|
-| Coin        | [[**4.x**](https://coin3d.github.io/Coin/)] [[3.1.x](http://doc.coin3d.org/Coin-3.1/)] [[3.0.x](http://doc.coin3d.org/Coin-3/)] [[2.x](http://doc.coin3d.org/Coin-2)] [[1.x](http://doc.coin3d.org/Coin-1/)] |
-| Quarter     | [[**1.x**](https://coin3d.github.io/Quarter/)] [[1.0](http://doc.coin3d.org/Quarter/)] |
-| SoQt        | [[**1.x**](https://coin3d.github.io/SoQt/)] |
-| SoWin       | [[**1.x**](https://coin3d.github.io/SoWin/)] |
-| SoXt        | [[**1.x**](https://coin3d.github.io/SoXt/)] |
+| Coin        | [[**4.x**](https://coin3d.github.io/Coin/html/)] [[3.1.x](http://doc.coin3d.org/Coin-3.1/)] [[3.0.x](http://doc.coin3d.org/Coin-3/)] [[2.x](http://doc.coin3d.org/Coin-2)] [[1.x](http://doc.coin3d.org/Coin-1/)] |
+| Quarter     | [[**1.x**](https://coin3d.github.io/Quarter/html/)] [[1.0](http://doc.coin3d.org/Quarter/)] |
+| SoQt        | [[**1.x**](https://coin3d.github.io/SoQt/html/)] |
+| SoWin       | [[**1.x**](https://coin3d.github.io/SoWin/html/)] |
+| SoXt        | [[**1.x**](https://coin3d.github.io/SoXt/html/)] |
 | Sc21        | [[**1.x**](http://doc.coin3d.org/Sc21/)] |
-| Simage      | [[**1.x**](https://coin3d.github.io/simage/)] |
-| Dime        | [[**0.9.x**](https://coin3d.github.io/dime/)] |
-| SmallChange | [[**1.x**](https://coin3d.github.io/SmallChange/)] |
-| SIM Voleon  | [[**2.x**](https://coin3d.github.io/SIMVoleon/)] |
+| Simage      | [[**1.x**](https://coin3d.github.io/simage/html/)] |
+| Dime        | [[**0.9.x**](https://coin3d.github.io/dime/html/)] |
+| SmallChange | [[**1.x**](https://coin3d.github.io/SmallChange/html/)] |
+| SIM Voleon  | [[**2.x**](https://coin3d.github.io/SIMVoleon/html/)] |
 
 This documentation can be generated for offline reading by anyone who has the Coin3D source code and the [Doxygen](http://www.doxygen.nl) utility.
 
