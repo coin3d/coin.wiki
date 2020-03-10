@@ -50,6 +50,8 @@ We strongly recommend you to specify the generator explicitly by using CMake's o
 E.g., when you install an additional development environment on Windows or a newer CMake version the default compiler for the platform selected by CMake may change.  
 Without the generator option CMake will pick up a different compiler by default. Otherwise CMake always uses the explicitly specified generator.
 
+Step (5) is always an optional build step for those who intend to create distributable packages for a specific platform.
+
 For additional configuration options not mentioned on the sample command lines see "CMake configuration options" on this page.
 
 ## Linux ##
@@ -79,7 +81,7 @@ For additional configuration options not mentioned on the sample command lines s
  If you just want a standard installation (or regenerate the Makefiles using cached options).  
  You may omit the generator, then the default generator for the platform is used.  
  CMake will create the build directory if it does not exist.  
- Coin uses an Out-of-source build mode, i.e. you must not run the cmake command directly from the source directory. Instead you need to run it from a separate build directory, e.g. `coin_build`.  
+ Coin uses an out-of-source build mode, i.e. you must not run the cmake command directly from the source directory. Instead you need to run it from a separate build directory, e.g. `coin_build`.  
  On recent CMake versions (3.13 and later) the option `-H` has been superseded by `-S`.  
  Or, if available, you can edit all options in a GUI like this  
     `cmake-gui ./coin`
@@ -100,7 +102,7 @@ For additional configuration options not mentioned on the sample command lines s
 ## Windows ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 2015 Win64" -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) cmake --build coin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build coin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
     (5) cd coin_build/cpack.d
@@ -109,7 +111,7 @@ For additional configuration options not mentioned on the sample command lines s
    or
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 2015 Win64" -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
     (3) MSBuild /p:Configuration=Release /t:ALL_BUILD Coin.sln /nologo /verbosity:minimal /maxcpucount
     (4) MSBuild /p:Configuration=Release /t:INSTALL Coin.sln /nologo /verbosity:minimal /maxcpucount
     (5) cd coin_build/cpack.d
@@ -121,7 +123,7 @@ For additional configuration options not mentioned on the sample command lines s
  If you just want a standard installation (or regenerate the build files using cached options).  
  You may omit the generator, then the default generator for the platform is used.  
  CMake will create the build directory if it does not exist.  
- Coin uses an Out-of-source build mode, i.e. you must not run the cmake command directly from the source directory.  Instead you need to run it from a separate build directory, e.g. `coin_build`.  
+ Coin uses an out-of-source build mode, i.e. you must not run the cmake command directly from the source directory.  Instead you need to run it from a separate build directory, e.g. `coin_build`.  
  On recent CMake versions (3.13 and later) the option `-H` has been superseded by `-S`.  
  Or, if available, you can edit all options in a GUI like this  
     `cmake-gui ./coin`
@@ -143,6 +145,19 @@ On Windows the Boost root directory need to be explicitly specified as it could 
 
 6. Finally when you are done remove the build directory  
     `rmdir /s coin_build`
+
+#### Note ####
+
+NURBS rendering in Coin relies heavily on GLU 1.3.  As Windows does not provide a proper GLU 1.3 implementation in its glu32.lib since years you need to build and install superglu before building Coin. Otherwise you will see tessellation artifacts.
+
+    (1) git clone --recurse-submodules https://github.com/coin3d/superglu superglu
+    (2) cmake -Hsuperglu -Bsuperglu_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D
+    (3) cmake --build superglu_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
+    (4) cmake --build superglu_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
+
+To build Coin with superglu you need to add the prefix path of its installation directory `-DCMAKE_PREFIX_PATH=C:\Coin3D` and `-DUSE_SUPERGLU=ON` to the CMake command line, e.g.
+
+    cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF -DUSE_SUPERGLU=ON
 
 ## macOS ##
 
@@ -171,7 +186,7 @@ On Windows the Boost root directory need to be explicitly specified as it could 
  If you just want a standard installation (or regenerate the Makefiles using cached options).  
  You may omit the generator, then the default generator for the platform is used.  
  CMake will create the build directory if it does not exist.  
- Coin uses an Out-of-source build mode, i.e. you must not run the cmake command directly from the source directory.  Instead you need to run it from a separate build directory, e.g. `coin_build`.  
+ Coin uses an out-of-source build mode, i.e. you must not run the cmake command directly from the source directory.  Instead you need to run it from a separate build directory, e.g. `coin_build`.  
  On recent CMake versions (3.13 and later) the option `-H` has been superseded by `-S`.  
  Or, if available, you can edit all options in a GUI like this  
     `cmake-gui ./coin`
@@ -212,67 +227,71 @@ This can be used to specify non standard installation places for required packag
 
     COIN_BUILD_SHARED_LIBS
 
-Build shared library when ON, static when OFF.  Default is ON.
+Build shared library when `ON`, static when `OFF`.  Default is `ON`.
 
     COIN_BUILD_DOCUMENTATION
 
-Build HTML documentation on all platforms when ON, as well as man pages on
-platforms other than Windows.  Default is OFF.  The latest version of the documentation can always be found on the [Documentation](https://github.com/coin3d/coin/wiki/Documentation) page of the wiki.
+Build HTML documentation on all platforms when `ON`, as well as man pages on
+platforms other than Windows.  Default is `OFF`.  The latest version of the documentation can always be found on the [Documentation](https://github.com/coin3d/coin/wiki/Documentation) page of the wiki.
 
     COIN_BUILD_DOCUMENTATION_MAN
 
-Build Coin man pages when ON on platforms other than Windows.  Default is OFF.
+Build Coin man pages when `ON` on platforms other than Windows.  Default is `OFF`.
 
     COIN_BUILD_DOCUMENTATION_QTHELP
 
-Build QtHelp documentation when ON (requires Qt installation [https://www.qt.io](https://www.qt.io) )
-Default is OFF.
+Build QtHelp documentation when `ON` (requires Qt installation [https://www.qt.io](https://www.qt.io) )
+Default is `OFF`.
 
     COIN_BUILD_DOCUMENTATION_CHM
 
-Build compressed HTML help manual on Windows platform when ON (requires Microsoft 
-HTML Help Workshop [download](https://go.microsoft.com/fwlink/?LinkId=14188)).  Default is OFF.
+Build compressed HTML help manual on Windows platform when `ON` (requires Microsoft 
+HTML Help Workshop [download](https://go.microsoft.com/fwlink/?LinkId=14188)).  Default is `OFF`.
 
     COIN_BUILD_INTERNAL_DOCUMENTATION
 
-Depends on `COIN_BUILD_DOCUMENTATION` to be ON.  When OFF (the default) only
+Depends on `COIN_BUILD_DOCUMENTATION` to be `ON`.  When `OFF` (the default) only
 the documentation regarding the public API will be built, and warnings for
 undocumented entities are turned on.  
-When ON the generated documentation will include internal classes, which can
+When `ON` the generated documentation will include internal classes, which can
 be useful for Coin developers.  Since it is less common to fully document
 internal entities, warnings for undocumented entities are turned off.
 
     COIN_BUILD_MAC_FRAMEWORK
 
-Build Coin as framework when ON, as library when OFF.  Default is OFF.  
+Build Coin as framework when `ON`, as library when `OFF`.  Default is `OFF`.  
 On macOS, the default behavior is to install Coin as a framework so you can compile/link with it by using the compiler option `-framework Inventor`.  
-If you want to make a plain installation into `${CMAKE_INSTALL_PREFIX}/{lib,include}` instead, set this option to OFF.
+If you want to make a plain installation into `${CMAKE_INSTALL_PREFIX}/{lib,include}` instead, set this option to `OFF`.
 
     COIN_BUILD_MAC_X11
 
-Link Coin to the X11 implementation of GL when ON, to OpenGL framework when OFF.  Default is OFF.  
+Link Coin to the X11 implementation of GL when `ON`, to OpenGL framework when `OFF`.  Default is `OFF`.  
 You need to have OpenMotif and XQuartz installed.
 
     COIN_BUILD_TESTS
 
-Build the provided test cases when ON.  Default is ON.
+Build the provided test cases when `ON`.  Default is `ON`.
 
     HAVE_MULTIPLE_VERSION
 
-Forces the use of versioned paths for includes and documentation when ON, usual behavior otherwise.
+Forces the use of versioned paths for includes and documentation when `ON`, usual behavior otherwise.
 
     COIN_BUILD_SINGLE_LIB
 
-Build only one library when ON, multiple when OFF.  Default is ON for Windows, OFF for other platforms.
+Build only one library when `ON`, multiple when `OFF`.  Default is `ON` for Windows, `OFF` for other platforms.
 
     COIN_BUILD_MSVC_MP
 
-Enable build with multiple processes in Visual Studio.  Default is ON.  
+Enable build with multiple processes in Visual Studio.  Default is `ON`.  
 (Only available when using Visual C++ compiler)
 
     BOOST_ROOT
 
 If you placed your Boost installation into a directory that is not known to CMake you may need to specify `BOOST ROOT` on the CMake command line, e.g. `-DBOOST_ROOT=/opt/local/boost-1.56.0` on Linux and `-DBOOST_ROOT=C:\Data\Boost-1.56.0 on Windows`.
+
+    USE_SUPERGLU
+
+NURBS rendering in Coin relies heavily on GLU 1.3 support. As Windows does not provide a GLU 1.3 implementation in its glu32.lib but only GLU 1.1 we provide superglu (a library that contains the SGI GLU 1.3 implementation).  By adding this setting to the command line Coin will search during the CMake configure step for the superglu library in the `CMAKE_PREFIX_PATH`.  Default is `OFF`.
 
 # GUI-Toolkit (SoQt, SoWin, SoXt, Quarter) build configuration using CMake #
 
@@ -292,7 +311,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 ## Windows ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
-    (2) cmake -Hsoqt -Bsoqt_build -G "Visual Studio 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\5.12.1\msvc2015_64" -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DSOQT_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hsoqt -Bsoqt_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\5.12.1\msvc2015_64" -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DSOQT_BUILD_DOCUMENTATION=OFF
     (3) cmake --build soqt_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build soqt_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
     (5) cd soqt_build/cpack.d
