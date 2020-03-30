@@ -216,7 +216,7 @@ The Debug build will append a `d` to the target library name.
     CMAKE_INSTALL_PREFIX
 
 Install path prefix, prepended onto install directories. If set to `/tmp` then the library will install into `/tmp/lib`.  
-When building and installing Coin as framework on macOS (e.g. add `-DCOIN_BUILD_MAC_FRAMEWORK=OFF` to the cmake call) you should set it to either
+When building and installing Coin as framework on macOS (e.g. add `-DCOIN_BUILD_MAC_FRAMEWORK=ON` to the cmake call) you should set it to either
 `~/Library/Frameworks`, `/Library/Frameworks`, `/System/Library/Frameworks`, or `/Network/Library/Frameworks`
 
     CMAKE_PREFIX_PATH
