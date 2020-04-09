@@ -332,11 +332,11 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 To use X11 on macOS you need to provide X11/XQuartz and OpenMotif packages and build Coin with an additional option `-DCOIN_BUILD_MAC_X11=ON`.
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF -DCOIN_BUILD_MAC_X11=ON
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) cmake --build coin_build --target install --config Release -- -j4
     (1) git clone --recurse-submodules https://github.com/coin3d/soxt soxt
-    (2) cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D" -DSOQT_BUILD_DOCUMENTATION=OFF -DSOQT_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D" -DSOXT_BUILD_DOCUMENTATION=OFF -DSXQT_BUILD_MAC_FRAMEWORK=OFF
     (3) cmake --build soxt_build --target all --config Release -- -j4
     (4) cmake --build soxt_build --target install --config Release -- -j4
     ...
