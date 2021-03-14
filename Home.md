@@ -38,6 +38,16 @@ There is a [mailing list](https://groups.google.com/group/coin3d-discuss) on Goo
 | [SIMVoleon](https://github.com/coin3d/simvoleon) | [![GitHub issues](https://img.shields.io/github/issues/coin3d/simvoleon.svg)](https://github.com/coin3d/simvoleon/issues/) [![GitHub pull-requests](https://img.shields.io/github/issues-pr/coin3d/simvoleon.svg)](https://github.com/coin3d/simvoleon/pulls/) | ![Build status](https://ci.appveyor.com/api/projects/status/467vd47yr8sah6n9?svg=true)| [SIMVoleon artifacts](https://github.com/coin3d/simvoleon/releases/tag/CI-builds) |
 | [SuperGLU](https://github.com/coin3d/superglu) | [![GitHub issues](https://img.shields.io/github/issues/coin3d/superglu.svg)](https://github.com/coin3d/superglu/issues/) [![GitHub pull-requests](https://img.shields.io/github/issues-pr/coin3d/superglu.svg)](https://github.com/coin3d/superglu/pulls/) | ![Build status](https://ci.appveyor.com/api/projects/status/1bxbd05h1hrlic6l/branch/master?svg=true) | [SuperGLU artifacts](https://github.com/coin3d/superglu/releases/CI-builds) |
 
+## Packaging status
+
+<table>
+  <tr><th>Coin3d</th><th>Coin4</th></tr>
+  <tr>
+    <td valign="top"><a href="https://repology.org/metapackage/coin3d/versions"><img src="https://repology.org/badge/vertical-allrepos/coin3d.svg?header=" alt="Packaging status Coin3d"></a></td>
+    <td valign="top"><a href="https://repology.org/metapackage/coin4/versions"><img src="https://repology.org/badge/vertical-allrepos/coin4.svg?header=" alt="Packaging status Coin4"></a></td>
+</tr>
+</table>
+
 ## Fork instructions
 
 If you are going to make a fork of the coin repository, be sure to also fork the submodules
