@@ -48,14 +48,17 @@ There is a [mailing list](https://groups.google.com/group/coin3d-discuss) on Goo
 </tr>
 </table>
 
-## Fork instructions
+## Clone instructions
 
-If you are going to make a fork of the coin repository, be sure to also fork the submodules
+If you are going to clone the Coin repository, be aware that almost all Coin3d repositories heavily make use of submodules.
+So a simple
 
-  - <https://github.com/coin3d/cpack.d> and
-  - <https://github.com/coin3d/generalmsvcgeneration>.
+     git clone https://github.com/coin3d/coin
 
-Without these you will get 404 errors when you try to clone or update from your new fork.
+would not get you a functional clone of the Coin repository. 
+Instead you need to use 
+
+     git clone --recurse-submodules https://github.com/coin3d/coin
 
 The submodules are listed in [.gitmodules](https://github.com/coin3d/coin/blob/master/.gitmodules), and the full documentation of Git submodules is [here](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
