@@ -41,10 +41,9 @@ There is a [mailing list](https://groups.google.com/group/coin3d-discuss) on Goo
 ## Packaging status
 
 <table>
-  <tr><th>Coin3d</th><th>Coin4</th></tr>
+  <tr><th>Coin3d</th></tr>
   <tr>
     <td valign="top"><a href="https://repology.org/metapackage/coin3d/versions"><img src="https://repology.org/badge/vertical-allrepos/coin3d.svg?header=" alt="Packaging status Coin3d"></a></td>
-    <td valign="top"><a href="https://repology.org/metapackage/coin4/versions"><img src="https://repology.org/badge/vertical-allrepos/coin4.svg?header=" alt="Packaging status Coin4"></a></td>
 </tr>
 </table>
 
