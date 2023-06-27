@@ -78,4 +78,4 @@ As a service to the user community Kongsberg re-licensed Coin3D under the [BSD 3
 
 [This letter](EndOfLifeLetter) was sent to Professional Edition License holders and the mailing lists in November 2011.
 
-The old web site www.coin3d.org has been shut down, and all requests are redirected to this page.
+The web site www.coin3d.org provides additional information regarding this project, with links to online API documetation.
