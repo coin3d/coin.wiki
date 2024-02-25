@@ -28,7 +28,7 @@ Instead of doing so you need to clone the repository, e.g. calling `git clone --
 Boost C++ libraries are needed (at least version 1.45.0 from [boost](http://www.boost.org)).  
 Up to now Coin only uses the header only libraries, so downloading and installing the sources without building is sufficient.  
 Boost binary packages are provided for Windows on [sourceforge](https://sourceforge.net/projects/boost/files/boost-binaries/).  To find out how the Visual Studio version is related to the internal numbering have a look at [Internal_version_numbering](https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B#Internal_version_numbering).  
-On Linux prebuilt binaries for your distribution should be provided by the package manager.
+On Linux prebuilt binaries for your distribution should be provided by the package manager.  
 Boost versions > 1.82 deprecated the support for C++03 standard.  If you want to use such a version you need to add CMAKE_CXX_STANDARD=11 to your CMake command line. See also [CMake configuration options](https://github.com/coin3d/coin/wiki/BuildWithCMake#cmake-configuration-options) further down this page.
 
 ## Doxygen ##
