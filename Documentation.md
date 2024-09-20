@@ -13,8 +13,8 @@ The source code has been commented for auto-generation of class hierarchy docume
 | SoQt        | [[**1.x**](https://www.coin3d.org/soqt/)] |
 | SoWin       | [[**1.x**](https://www.coin3d.org/sowin/)] |
 | SoXt        | [[**1.x**](https://www.coin3d.org/soxt/)] |
-| SoWx        | [[**1.x**](https://www.coin3d.org/sowx/)] |
-| SoGtk       | [[**1.x**](https://www.coin3d.org/sogtk/)] |
+| SoWx        | [[**0.1.x**](https://www.coin3d.org/sowx/)] |
+| SoGtk       | [[**0.1.x**](https://www.coin3d.org/sogtk/)] |
 | Sc21        | [[**1.x**](http://doc.coin3d.org/Sc21/)] |
 | Simage      | [[**1.x**](https://www.coin3d.org/simage/)] |
 | Dime        | [[**0.9.x**](https://www.coin3d.org/dime/)] |
