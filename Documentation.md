@@ -8,16 +8,18 @@ The source code has been commented for auto-generation of class hierarchy docume
 
 |             |                                                                 |
 |-------------|-----------------------------------------------------------------|
-| Coin        | [[**4.x**](https://coin3d.github.io/Coin/html/)] [[3.1.x](http://doc.coin3d.org/Coin-3.1/)] [[3.0.x](http://doc.coin3d.org/Coin-3/)] [[2.x](http://doc.coin3d.org/Coin-2)] [[1.x](http://doc.coin3d.org/Coin-1/)] |
-| Quarter     | [[**1.x**](https://coin3d.github.io/Quarter/html/)] [[1.0](http://doc.coin3d.org/Quarter/)] |
-| SoQt        | [[**1.x**](https://coin3d.github.io/SoQt/html/)] |
-| SoWin       | [[**1.x**](https://coin3d.github.io/SoWin/html/)] |
-| SoXt        | [[**1.x**](https://coin3d.github.io/SoXt/html/)] |
+| Coin        | [[**4.x**](https://www.coin3d.org/coin/)] [[3.1.x](http://doc.coin3d.org/Coin-3.1/)] [[3.0.x](http://doc.coin3d.org/Coin-3/)] [[2.x](http://doc.coin3d.org/Coin-2)] [[1.x](http://doc.coin3d.org/Coin-1/)] |
+| Quarter     | [[**1.x**](https://www.coin3d.org/quarter/)] [[1.0](http://doc.coin3d.org/Quarter/)] |
+| SoQt        | [[**1.x**](https://www.coin3d.org/soqt/)] |
+| SoWin       | [[**1.x**](https://www.coin3d.org/sowin/)] |
+| SoXt        | [[**1.x**](https://www.coin3d.org/soxt/)] |
+| SoWx        | [[**1.x**](https://www.coin3d.org/sowx/)] |
+| SoGtk       | [[**1.x**](https://www.coin3d.org/sogtk/)] |
 | Sc21        | [[**1.x**](http://doc.coin3d.org/Sc21/)] |
-| Simage      | [[**1.x**](https://coin3d.github.io/simage/html/)] |
-| Dime        | [[**0.9.x**](https://coin3d.github.io/dime/html/)] |
-| SmallChange | [[**1.x**](https://coin3d.github.io/SmallChange/html/)] |
-| SIM Voleon  | [[**2.x**](https://coin3d.github.io/SIMVoleon/html/)] |
+| Simage      | [[**1.x**](https://www.coin3d.org/simage/)] |
+| Dime        | [[**0.9.x**](https://www.coin3d.org/dime/)] |
+| SmallChange | [[**1.x**](https://www.coin3d.org/smallchange/)] |
+| SIM Voleon  | [[**2.x**](https://www.coin3d.org/simvoleon/)] |
 
 This documentation can be generated for offline reading by anyone who has the Coin3D source code and the [Doxygen](http://www.doxygen.nl) utility.
 
