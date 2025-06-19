@@ -58,7 +58,7 @@ For additional configuration options not mentioned on the sample command lines s
 ## Linux ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) cd coin_build
         make
     (4) make install
@@ -69,7 +69,7 @@ For additional configuration options not mentioned on the sample command lines s
   or
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) cmake --build coin_build --target install --config Release -- -j4
     (5) cd coin_build/cpack.d
@@ -103,7 +103,7 @@ For additional configuration options not mentioned on the sample command lines s
 ## Windows ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build coin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build coin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
     (5) cd coin_build/cpack.d
@@ -112,7 +112,7 @@ For additional configuration options not mentioned on the sample command lines s
    or
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) MSBuild /p:Configuration=Release /t:ALL_BUILD Coin.sln /nologo /verbosity:minimal /maxcpucount
     (4) MSBuild /p:Configuration=Release /t:INSTALL Coin.sln /nologo /verbosity:minimal /maxcpucount
     (5) cd coin_build/cpack.d
@@ -163,7 +163,7 @@ To build Coin with superglu you need to add the prefix path of its installation 
 ## macOS ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF -DCOIN_USE_CPACK=ON
     (3) cd coin_build
         make
     (4) sudo make install
@@ -174,7 +174,7 @@ To build Coin with superglu you need to add the prefix path of its installation 
    or
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) sudo cmake --build coin_build --target install --config Release -- -j4
     (5) cd coin_build/cpack.d
@@ -229,6 +229,10 @@ This can be used to specify non standard installation places for required packag
     COIN_BUILD_SHARED_LIBS
 
 Build shared library when `ON`, static when `OFF`.  Default is `ON`.
+
+    COIN_USE_CPACK
+
+Enables packaging when `ON`, static when `OFF`.  Default is `OFF` as most distributions provide their own packaging.
 
     COIN_BUILD_DOCUMENTATION
 
@@ -306,7 +310,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 ## Linux ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
-    (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOQT_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOQT_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build soqt_build --target all --config Release -- -j4
     (4) cmake --build soqt_build --target install --config Release -- -j4
     (5) cd cpack.d
@@ -316,7 +320,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 ## Windows ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
-    (2) cmake -Hsoqt -Bsoqt_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\5.12.1\msvc2015_64" -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DSOQT_BUILD_DOCUMENTATION=OFF
+    (2) cmake -Hsoqt -Bsoqt_build -G "Visual Studio 14 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\5.12.1\msvc2015_64" -DBOOST_ROOT=C:\Data\Boost-1.56.0 -DSOQT_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build soqt_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
     (4) cmake --build soqt_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
     (5) cd soqt_build/cpack.d
@@ -325,7 +329,7 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 ## macOS ##
 
     (1) git clone --recurse-submodules https://github.com/coin3d/soqt soqt
-    (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D;/usr/local/Cellar/qt/5.12.1" -DSOQT_BUILD_DOCUMENTATION=OFF -DSOQT_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hsoqt -Bsoqt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D;/usr/local/Cellar/qt/5.12.1" -DSOQT_BUILD_DOCUMENTATION=OFF -DSOQT_BUILD_MAC_FRAMEWORK=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build soqt_build --target all --config Release -- -j4
     (4) cmake --build soqt_build --target install --config Release -- -j4
     (5) cd cpack.d
@@ -337,11 +341,11 @@ To build a GUI toolkit different from SoQt simply replace `soqt` with `sowin`, `
 To use X11 on macOS you need to provide X11/XQuartz and OpenMotif packages and build Coin with an additional option `-DCOIN_BUILD_MAC_X11=ON`.
 
     (1) git clone --recurse-submodules https://github.com/coin3d/coin coin
-    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF -DCOIN_BUILD_MAC_X11=ON
+    (2) cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCOIN_BUILD_DOCUMENTATION=OFF -DCOIN_BUILD_MAC_FRAMEWORK=OFF -DCOIN_BUILD_MAC_X11=ON -DCOIN_USE_CPACK=ON
     (3) cmake --build coin_build --target all --config Release -- -j4
     (4) cmake --build coin_build --target install --config Release -- -j4
     (1) git clone --recurse-submodules https://github.com/coin3d/soxt soxt
-    (2) cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D" -DSOXT_BUILD_DOCUMENTATION=OFF -DSXQT_BUILD_MAC_FRAMEWORK=OFF
+    (2) cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/Users/name/Coin3D -DCMAKE_PREFIX_PATH="/Users/name/Coin3D" -DSOXT_BUILD_DOCUMENTATION=OFF -DSXQT_BUILD_MAC_FRAMEWORK=OFF -DCOIN_USE_CPACK=ON
     (3) cmake --build soxt_build --target all --config Release -- -j4
     (4) cmake --build soxt_build --target install --config Release -- -j4
     ...
