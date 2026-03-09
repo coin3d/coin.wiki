@@ -1,7 +1,7 @@
 You are here: [Home](Home) → [Documentation](Documentation) → How to get the source code from Mercurial
 
 >[!Note]
-> Mercurial repositories on Bitbucket are no longer supported. This wiki page is obsolete.
+> Mercurial repositories on Bitbucket are no longer supported. This wiki page is OBSOLETE.
 
 # How to get the source code from Mercurial
 
