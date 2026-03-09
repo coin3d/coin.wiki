@@ -1,5 +1,8 @@
 You are here: [Home](Home) → [Documentation](Documentation) → How to get the source code from Mercurial
 
+>[!Warning]
+> Mercurial repositories on Bitbucket are no longer supported. This wiki page is obsolete.
+
 # How to get the source code from Mercurial
 
 Read access to the Coin3D and SIM Voleon Mercurial repositories is
